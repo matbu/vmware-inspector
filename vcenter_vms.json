@@ -1,0 +1,52 @@
+[
+  {
+    "name": "rhel-9.4",
+    "instanceUuid": "",
+    "path": "[vmware-migrations] rhel-9.4/rhel-9.4.vmx",
+    "guestFullName": "Red Hat Enterprise Linux 9 (64-bit)",
+    "guestId": "rhel9_64Guest",
+    "overallStatus": "green",
+    "powerState": "poweredOff",
+    "numCpu": 1,
+    "memoryMB": 2048,
+    "toolsRunningStatus": "guestToolsNotRunning",
+    "ipAddress": null,
+    "disks": [
+      {
+        "label": "Hard disk 1",
+        "capacityKB": 20971520,
+        "backing": "<class 'pyVmomi.VmomiSupport.vim.vm.device.VirtualDisk.FlatVer2BackingInfo'>",
+        "fileName": "[vmware-migrations] rhel-9.4/rhel-9.4-000001.vmdk",
+        "thinProvisioned": false,
+        "eagerlyScrub": false
+      }
+    ],
+    "nics": [
+      {
+        "label": "Network adapter 1",
+        "macAddress": "00:50:56:8b:",
+        "connected": false,
+        "network": null
+      }
+    ],
+    "snapshots": [
+      {
+        "name": "osm-snap",
+        "description": "OS Migrate snapshot.",
+        "createTime": "2025-12-08T09:45:38.708025+00:00",
+        "state": "poweredOff"
+      }
+    ],
+    "cbtEnabled": null,
+    "storage": [
+      {
+        "name": "vmware-migrations",
+        "capacity": 4397778075648,
+        "freeSpace": 4311500193792
+      }
+    ],
+    "notes": "",
+    "timestamp": "2026-01-08T20:57:50.603798Z",
+    "host": "'vim.HostSystem:host-64'"
+  }
+]
